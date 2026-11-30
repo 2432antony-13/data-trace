@@ -72,7 +72,7 @@
   "updatedAt": "2026-11-29T09:39:56.846Z"
  },
  {
-  "id": "upd_ing_892f1027-3455-4154-ad99-2f3d69a008d2",
+  "id": "upd_ing_d23e02f5-a282-490f-8d47-5113a6566ced",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_1_cap_300_en",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -88,15 +88,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 1 — 300 (Current version, English)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "6c60f2e840d3982395ad50fff828e10969836705b6b3aa072555f59f94467928",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_ebebaae6-981c-419f-93c9-764dd19f4070",
+  "id": "upd_ing_57285c5b-375e-46b4-94fe-316e6e3c935d",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_301_cap_600_en",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -112,15 +112,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 301 — 600 (Current version, English)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "fdffcb3f66686b844e96cfb814d34c3b82ab873aebc2f4b1328f7257c47b89db",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_6499fda1-72a0-4a8a-8088-eb27fec7c18d",
+  "id": "upd_ing_03ddadff-3b20-4d57-972d-ff409891d352",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_601_cap_end_en",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -136,15 +136,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 601 and onwards (Current version, English)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_en.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "869d145247e0809a9740b9f030c836a86195196bb7118cd4c55b86e5a18396d6",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_cae37353-3664-4c5a-a420-c454500743b2",
+  "id": "upd_ing_3898af4f-54de-48cb-ad87-8952d0137c30",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_instruments_en",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -160,15 +160,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Instruments & Others (Current version, English)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_en.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "10cb6beab5af461f994c9443228b397c91997a785660c2c46af8a49f47490a7f",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_152eef40-523d-43ce-b691-f3bde2107dab",
+  "id": "upd_ing_a0d4956c-89dd-4f8b-ab68-713fe1861823",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_1_cap_300_zh-Hant",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -184,15 +184,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 1 — 300 (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "ef03a6838e5381e9498e978e079821245fc3fae7508d92659006e60b743482d6",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_31465393-252e-4dea-b610-8273033f105b",
+  "id": "upd_ing_cfd9a25a-4118-4ec4-a90e-e1b34100f011",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_301_cap_600_zh-Hant",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -208,15 +208,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 301 — 600 (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hant.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "1a6298f8fe956a873eb5c1238b8288decac7e31231a08d7c9bfee45682e96f09",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_1f890721-0f54-49f4-b671-e3940340b00e",
+  "id": "upd_ing_f7278688-7a91-4b48-8fc6-fec23657d40f",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_601_cap_end_zh-Hant",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -232,15 +232,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 601 and onwards (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hant.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "3525bd09e3f3aaa85b64a52d639e9c92c4eac7a9a013f4f78e43327c587990d4",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_646c6d3c-1e04-4670-9d0e-e90e0fa859d2",
+  "id": "upd_ing_79202972-31df-4d4a-9eb5-dbcde887cd02",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_instruments_zh-Hant",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -256,15 +256,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Instruments & Others (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_zh-Hant.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "533f05d87f1c4915fdef60dc787caade024f5fba0a8efd17fd4b44edbb7950e8",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_44217e50-74b0-4304-a627-5cfb168ab446",
+  "id": "upd_ing_ff665b9e-2091-45f7-ac89-c42a1aea384c",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_1_cap_300_zh-Hans",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -280,15 +280,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 1 — 300 (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hans.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "6199a84aaa4fa5e5758cf79dbc1a729bc53393803ff39ca56ccb7d45bb490422",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_69eb9baa-a16a-4191-9b89-69d523a57be3",
+  "id": "upd_ing_31876529-0fcc-461f-a9f4-abd5db6f3579",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_301_cap_600_zh-Hans",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -304,15 +304,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 301 — 600 (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hans.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "e23ee1a0d79c1434fe6c066ae7c7104d8db82133624db744df693e759e9079fc",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_96e4c246-ea6e-482f-ad6b-4749dca33fde",
+  "id": "upd_ing_2a1a1ace-58e0-4f4b-a2f8-fd3e47636d9c",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_leg_cap_601_cap_end_zh-Hans",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -328,15 +328,15 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 601 and onwards (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hans.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "9e255e8ae81c5628c850e271998a25e64dd23cb7bb8aef1aa4e000278656ebbf",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
-  "id": "upd_ing_b836e4cf-6656-4ba8-b06f-3680da60600e",
+  "id": "upd_ing_1f42b5ce-f3bb-47fa-b4fd-df23e18ae806",
   "externalId": "hk:event:hkel-dataset:2026-11-24-hkel_c_instruments_zh-Hans",
   "regulationId": null,
   "jurisdiction": "HK",
@@ -352,12 +352,12 @@
   "summaryZh": "【自动收录】Hong Kong Legislation: Instruments & Others (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
   "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_zh-Hans.zip",
   "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
-  "sourceCheckedAt": "2026-11-29T09:39:50.952Z",
+  "sourceCheckedAt": "2026-11-30T10:49:32.171Z",
   "contentHash": "c5706554469010c8d82e9b91d55ee5829062c875094aba9a3527e43c3cb843fb",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.952Z",
-  "updatedAt": "2026-11-29T09:39:56.846Z"
+  "createdAt": "2026-11-30T10:49:32.171Z",
+  "updatedAt": "2026-11-30T10:49:35.045Z"
  },
  {
   "id": "upd_ing_1cc906b3-35a4-41e5-bb52-19e6f7f90944",
@@ -3505,8 +3505,8 @@
   "contentHash": "cf00dbd72187736dfbc839ccb1e51f547fbf5f32be9d3f8c4e0809a6ee964c77",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_pdpa_2025",
@@ -3536,8 +3536,8 @@
   "contentHash": "4240d447834d58a1f947a9e3133294999df7e68ff04cc3bddd907352f04e2a9e",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_breach_regs_2024",
@@ -3564,8 +3564,8 @@
   "contentHash": "ab45fe6ac3fa8bdf5b1cbeabbe81801e5ebdf59b7f526ee907d37db3a485a953",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_hkid_guide_2024",
@@ -3593,8 +3593,8 @@
   "contentHash": "04e949c0c97bee7386599e55f9229ffb38f55d5a411b6215ad3c1640634204e4",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_gba_scc_2023",
@@ -3620,8 +3620,8 @@
   "contentHash": "cb60c736262fba1081150b996918a2179230b96803901c3e8dfaae9bdc33a758",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_breach_guide_2023",
@@ -3648,8 +3648,8 @@
   "contentHash": "24aa320d13544429099fba92c2562b1eb53c509ed861a34d5c91e72891a86776",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_penalties_2022",
@@ -3679,8 +3679,8 @@
   "contentHash": "8173f373c6dbc2e9a8dec155c67e428f45172d13c0cf6af7604442fbe290367a",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_doxxing_2021",
@@ -3710,8 +3710,8 @@
   "contentHash": "fefed3b02f2f1014eccd14de476f0a57940728e57ddd47e3b81127dbaf9e75ff",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_2020_amendment",
@@ -3741,8 +3741,8 @@
   "contentHash": "ce48c888a358260213b7d9f03d68b724837b700fd2d45b3604f5c48d8d2bf1da",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_breach_regs",
@@ -3769,8 +3769,8 @@
   "contentHash": "11c9fcebdb50191d736758ccb23c10dbd11821f16c271ffcfb0d38bb065ca665",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_mas_trm_2021",
@@ -3799,8 +3799,8 @@
   "contentHash": "555044f582f95df6f13c36b2dfd26974286f072875e3f48da765efb16d3bf8d2",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_sg_core_2014",
@@ -3830,8 +3830,8 @@
   "contentHash": "1db85f94299bd0558313adbcc737126dd7787248477839b649ec52c555d6e174",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_direct_marketing_2013",
@@ -3861,8 +3861,8 @@
   "contentHash": "f44b062ff057966f977bb89bdbe7e1538db7fb3fc58056f448294c66287e1f9e",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_uemo_2007",
@@ -3891,8 +3891,8 @@
   "contentHash": "d994ed1d6ef83fefec9da0e0f8bbb7dd048501c966c5a352a0ae3ef4fe4ea11a",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_tmg1_issue_2003",
@@ -3921,8 +3921,8 @@
   "contentHash": "8d707fa48f3a18024929ee9634a1e5eb28b818ca47f3224c700f2df6d9405295",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  },
  {
   "id": "upd_hk_pdpo_commencement",
@@ -3952,7 +3952,7 @@
   "contentHash": "3d5861e2efbbd3480916f4e37e0d13f7698aedad7ea254f11558732f7c6fcfab",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-11-29T09:39:50.949Z",
-  "updatedAt": "2026-11-29T09:39:56.907Z"
+  "createdAt": "2026-11-30T10:49:32.167Z",
+  "updatedAt": "2026-11-30T10:49:35.115Z"
  }
 ]
