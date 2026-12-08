@@ -1,5 +1,365 @@
 [
  {
+  "id": "upd_ing_6a64abc2-e417-4d65-8d7f-347fb9d26f3b",
+  "externalId": "sg:event:imda-codes:2026-12-08-codes-of-practice-and-guidelines---infocomm",
+  "regulationId": null,
+  "jurisdiction": "SG",
+  "eventType": "source_refresh",
+  "title": "Codes of Practice and Guidelines - Infocomm",
+  "summary": "New IMDA Singapore update detected: Codes of Practice and Guidelines - Infocomm. Pending editorial review.",
+  "eventDate": "2026-12-08",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Codes of Practice and Guidelines - Infocomm（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://www.imda.gov.sg/regulations-and-licences/regulations/codes-of-practice/codes-of-practice-and-guidelines---infocomm",
+  "sourceName": "IMDA Singapore",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "56f16ad7e31ed5c9f1ffbb775cb638c79a38431589f49c43fa68c0e806527d82",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_02474470-40c8-44e5-831f-8df8bbcd7977",
+  "externalId": "sg:event:imda-codes:2026-12-08-codes-of-practice-and-guidelines---media",
+  "regulationId": null,
+  "jurisdiction": "SG",
+  "eventType": "source_refresh",
+  "title": "Codes of Practice - Media",
+  "summary": "New IMDA Singapore update detected: Codes of Practice - Media. Pending editorial review.",
+  "eventDate": "2026-12-08",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Codes of Practice - Media（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://www.imda.gov.sg/regulations-and-licences/regulations/codes-of-practice/codes-of-practice-and-guidelines---media",
+  "sourceName": "IMDA Singapore",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "d6e041e54493748cfeac6565aa923bf81e304c0918992e041f9382a0f29107f7",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_de00f855-d454-4151-b5df-5e769397f537",
+  "externalId": "sg:event:imda-codes:2026-12-08-codes-of-practice-and-guidelines---postal",
+  "regulationId": null,
+  "jurisdiction": "SG",
+  "eventType": "source_refresh",
+  "title": "Codes of Practice and Guidelines - Postal",
+  "summary": "New IMDA Singapore update detected: Codes of Practice and Guidelines - Postal. Pending editorial review.",
+  "eventDate": "2026-12-08",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Codes of Practice and Guidelines - Postal（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://www.imda.gov.sg/regulations-and-licences/regulations/codes-of-practice/codes-of-practice-and-guidelines---postal",
+  "sourceName": "IMDA Singapore",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "154e90b74e7f1e8ec9a12ea10f8ac1592704abe256e1404e4f8bdba4b0efdf47",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_8d9ed400-68ee-483d-9522-f84223552c13",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_1_cap_300_en",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 1 — 300 (Current version, English)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 1 — 300 (Current version, English). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 1 — 300 (Current version, English)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "478c6cc1448338c2494219007e1061f4f4cece06800898c21e12a2569090b4d8",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_3c198742-2f71-4247-a388-4ed0ffb82776",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_301_cap_600_en",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 301 — 600 (Current version, English)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 301 — 600 (Current version, English). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 301 — 600 (Current version, English)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "7914a5e38206c156a4bcc364cd29496a995f315969c67f0a14b3f3590cf58a5b",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_a25758a8-b387-4c42-8442-2be7794ecf96",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_601_cap_end_en",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 601 and onwards (Current version, English)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 601 and onwards (Current version, English). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 601 and onwards (Current version, English)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_en.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "0ce9e24380114f6cf57439cb3b60e536139588a7c8dce03f1e07a772a2eeb3c0",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_d75e346a-81d4-43d5-99f7-b20185d7483c",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_instruments_en",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Instruments & Others (Current version, English)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Instruments & Others (Current version, English). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Instruments & Others (Current version, English)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_en.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "d4e21b387ab5c57655aa147acf2ad57eae15d00d3154e3a89f889fe649b71177",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_2e565036-1906-46a5-ac3a-206255c2a907",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_1_cap_300_zh-Hant",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 1 — 300 (Current version, Traditional Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 1 — 300 (Current version, Traditional Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 1 — 300 (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "2d6b5ce820afebcada1d2e4126704cad11166c3b1b23ccb00059ddd81c87d253",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_5456425b-e560-4079-be03-b2fb219997af",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_301_cap_600_zh-Hant",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 301 — 600 (Current version, Traditional Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 301 — 600 (Current version, Traditional Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 301 — 600 (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hant.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "a0ed544e19b29320202ad2bb0e2a445ca431607119d858b25e85e6aeeb998b2d",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_fe87f513-d853-4d3a-8d09-c074e78905c9",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_601_cap_end_zh-Hant",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 601 and onwards (Current version, Traditional Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 601 and onwards (Current version, Traditional Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 601 and onwards (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hant.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "0d17aac9ee10868c10b93446de9fa5cca9ec74ae69a831c05faffc8c4203a1bb",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_14a3fe10-5b5a-4664-9dd5-a66b298a5b4c",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_instruments_zh-Hant",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Instruments & Others (Current version, Traditional Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Instruments & Others (Current version, Traditional Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Instruments & Others (Current version, Traditional Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_zh-Hant.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "462c02828f865c92222ada3bffb741e58b4e9452cf75c100e78f1bcbd83a0d67",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_19934f15-ff07-48ed-bb58-b50481e27128",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_1_cap_300_zh-Hans",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 1 — 300 (Current version, Simplified Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 1 — 300 (Current version, Simplified Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 1 — 300 (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hans.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "37b36824dff9f69aef5f03841712600b6a2b2759578822f61d8da02819fcb15b",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_08cfa3e0-d5fc-4ed1-92a7-7caa6a64468d",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_301_cap_600_zh-Hans",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 301 — 600 (Current version, Simplified Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 301 — 600 (Current version, Simplified Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 301 — 600 (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hans.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "06658c712c273391e189078c3343ee8a2247441be0fdd125c7a411c576a852d9",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_370f1fad-5f01-4990-beb8-af1e5745ace5",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_leg_cap_601_cap_end_zh-Hans",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Caps. 601 and onwards (Current version, Simplified Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Caps. 601 and onwards (Current version, Simplified Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Caps. 601 and onwards (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hans.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "e5394a9e8750c95af88c88e5293427e2e175eccaff6e42142836a6cb4f220b8c",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
+  "id": "upd_ing_a77ba55c-dc63-4dd7-a420-5c3b22ccef0c",
+  "externalId": "hk:event:hkel-dataset:2026-12-07-hkel_c_instruments_zh-Hans",
+  "regulationId": null,
+  "jurisdiction": "HK",
+  "eventType": "source_refresh",
+  "title": "Hong Kong Legislation: Instruments & Others (Current version, Simplified Chinese)",
+  "summary": "New Hong Kong e-Legislation (DATA.GOV.HK) update detected: Hong Kong Legislation: Instruments & Others (Current version, Simplified Chinese). Pending editorial review.",
+  "eventDate": "2026-12-07",
+  "importance": "medium",
+  "industries": [
+   "cross_industry"
+  ],
+  "topics": [],
+  "summaryZh": "【自动收录】Hong Kong Legislation: Instruments & Others (Current version, Simplified Chinese)（机器采集自官方源，人工精校待补）",
+  "sourceUrl": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_zh-Hans.zip",
+  "sourceName": "Hong Kong e-Legislation (DATA.GOV.HK)",
+  "sourceCheckedAt": "2026-12-08T12:37:14.575Z",
+  "contentHash": "b802faff07714b25e8d771813cd29871ce70e9458ed8437679bd3c4c4c38b850",
+  "previousVersionExternalId": null,
+  "status": "published",
+  "createdAt": "2026-12-08T12:37:14.575Z",
+  "updatedAt": "2026-12-08T12:37:17.906Z"
+ },
+ {
   "id": "upd_ing_6876a200-917c-4c15-af84-211862ddd11e",
   "externalId": "sg:event:imda-codes:2026-12-06-codes-of-practice-and-guidelines---infocomm",
   "regulationId": null,
@@ -3865,8 +4225,8 @@
   "contentHash": "cf00dbd72187736dfbc839ccb1e51f547fbf5f32be9d3f8c4e0809a6ee964c77",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_pdpa_2025",
@@ -3896,8 +4256,8 @@
   "contentHash": "4240d447834d58a1f947a9e3133294999df7e68ff04cc3bddd907352f04e2a9e",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_breach_regs_2024",
@@ -3924,8 +4284,8 @@
   "contentHash": "ab45fe6ac3fa8bdf5b1cbeabbe81801e5ebdf59b7f526ee907d37db3a485a953",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_hkid_guide_2024",
@@ -3953,8 +4313,8 @@
   "contentHash": "04e949c0c97bee7386599e55f9229ffb38f55d5a411b6215ad3c1640634204e4",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_gba_scc_2023",
@@ -3980,8 +4340,8 @@
   "contentHash": "cb60c736262fba1081150b996918a2179230b96803901c3e8dfaae9bdc33a758",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_breach_guide_2023",
@@ -4008,8 +4368,8 @@
   "contentHash": "24aa320d13544429099fba92c2562b1eb53c509ed861a34d5c91e72891a86776",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_penalties_2022",
@@ -4039,8 +4399,8 @@
   "contentHash": "8173f373c6dbc2e9a8dec155c67e428f45172d13c0cf6af7604442fbe290367a",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_doxxing_2021",
@@ -4070,8 +4430,8 @@
   "contentHash": "fefed3b02f2f1014eccd14de476f0a57940728e57ddd47e3b81127dbaf9e75ff",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_2020_amendment",
@@ -4101,8 +4461,8 @@
   "contentHash": "ce48c888a358260213b7d9f03d68b724837b700fd2d45b3604f5c48d8d2bf1da",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_breach_regs",
@@ -4129,8 +4489,8 @@
   "contentHash": "11c9fcebdb50191d736758ccb23c10dbd11821f16c271ffcfb0d38bb065ca665",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_mas_trm_2021",
@@ -4159,8 +4519,8 @@
   "contentHash": "555044f582f95df6f13c36b2dfd26974286f072875e3f48da765efb16d3bf8d2",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_sg_core_2014",
@@ -4190,8 +4550,8 @@
   "contentHash": "1db85f94299bd0558313adbcc737126dd7787248477839b649ec52c555d6e174",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_direct_marketing_2013",
@@ -4221,8 +4581,8 @@
   "contentHash": "f44b062ff057966f977bb89bdbe7e1538db7fb3fc58056f448294c66287e1f9e",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_uemo_2007",
@@ -4251,8 +4611,8 @@
   "contentHash": "d994ed1d6ef83fefec9da0e0f8bbb7dd048501c966c5a352a0ae3ef4fe4ea11a",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_tmg1_issue_2003",
@@ -4281,8 +4641,8 @@
   "contentHash": "8d707fa48f3a18024929ee9634a1e5eb28b818ca47f3224c700f2df6d9405295",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  },
  {
   "id": "upd_hk_pdpo_commencement",
@@ -4312,7 +4672,7 @@
   "contentHash": "3d5861e2efbbd3480916f4e37e0d13f7698aedad7ea254f11558732f7c6fcfab",
   "previousVersionExternalId": null,
   "status": "published",
-  "createdAt": "2026-12-07T10:46:48.242Z",
-  "updatedAt": "2026-12-07T10:46:52.793Z"
+  "createdAt": "2026-12-08T12:37:14.572Z",
+  "updatedAt": "2026-12-08T12:37:17.967Z"
  }
 ]
