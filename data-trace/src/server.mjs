@@ -478,15 +478,24 @@ function handleApi(request, response, url, db, env, limiter) {
     const jurisdiction = url.searchParams.get('jurisdiction');
     const industry = url.searchParams.get('industry');
     const topic = url.searchParams.get('topic');
-    const limit = Math.min(Math.max(Number(url.searchParams.get('limit')) || 50, 1), 100);
+    const limit = Math.min(Math.max(Math.floor(Number(url.searchParams.get('limit')) || 50), 1), 100);
+    const afterDate = url.searchParams.get('afterDate');
+    const afterId = url.searchParams.get('afterId');
     const clauses = ["status='published'"];
     const values = [];
     if (jurisdiction && knownJurisdictionCodes(db).has(jurisdiction)) { clauses.push('jurisdiction=?'); values.push(jurisdiction); }
     if (CLASSIFICATION_PATTERN.test(industry || '')) { clauses.push('EXISTS (SELECT 1 FROM json_each(updates.industries) WHERE value=?)'); values.push(industry); }
     if (CLASSIFICATION_PATTERN.test(topic || '')) { clauses.push('EXISTS (SELECT 1 FROM json_each(updates.topics) WHERE value=?)'); values.push(topic); }
+    // Continue the (date DESC, id ASC) order even if a newer row arrived between pages.
+    if (afterDate && afterId) {
+      clauses.push('(event_date < ? OR (event_date = ? AND id > ?))');
+      values.push(afterDate, afterDate, afterId);
+    }
     const where = `WHERE ${clauses.join(' AND ')}`;
-    const rows = db.prepare(`SELECT * FROM updates ${where} ORDER BY event_date DESC, id LIMIT ?`).all(...values, limit);
-    return json(response, 200, { data: rows.map(mapUpdate), total: rows.length });
+    const rows = db.prepare(`SELECT * FROM updates ${where} ORDER BY event_date DESC, id LIMIT ?`).all(...values, limit + 1);
+    // Preserve total as the page length for existing consumers.
+    const data = rows.slice(0, limit).map(mapUpdate);
+    return json(response, 200, { data, total: data.length, hasMore: rows.length > limit });
   }
 
   if (request.method === 'GET' && url.pathname === '/api/briefings/preview') {
