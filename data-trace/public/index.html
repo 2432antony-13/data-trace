@@ -117,6 +117,12 @@
           <button class="chip active" data-timeline-jurisdiction="" data-i18n="filter.all">All</button><span id="timeline-jurisdiction-chips" class="jurisdiction-chips"></span>
         </div>
       </header>
+      <details id="briefing-review" class="briefing-review">
+        <summary data-i18n="review.title">Review briefing</summary>
+        <p data-i18n="review.boundary">A read-only view for checking saved signals. Nothing is sent or scheduled here.</p>
+        <div id="briefing-review-status" role="status"></div>
+        <div id="briefing-review-content"></div>
+      </details>
       <div class="timeline-layout">
         <aside class="timeline-legend">
           <p id="timeline-progress" role="status"></p>
@@ -136,10 +142,7 @@
           <span data-i18n="subscribe.eyebrow" class="eyebrow">SIGNAL DELIVERY</span>
           <h1 data-i18n="subscribe.title">Do not leave change<br>inside the browser.</h1>
           <p data-i18n="subscribe.body">Choose a fixed jurisdiction plan and delivery mode. Daily briefings run at 08:00 Beijing time; high-impact alerts are prepared immediately.</p>
-          <div class="briefing-preview">
-            <div class="mail-window-head"><span></span><span></span><span></span><b data-i18n="briefing.preview">DAILY BRIEFING / PREVIEW</b></div>
-            <div data-i18n="briefing.loading" id="briefing-preview-body">Generating the latest briefing preview…</div>
-          </div>
+          <button type="button" class="button ghost review-entry" data-review-entry data-i18n="review.open">Open read-only briefing</button>
         </div>
         <form id="subscription-form" class="subscription-card" novalidate>
           <div class="form-head"><span data-i18n="subscribe.settings">Subscription settings</span><span class="step-label">01 / 02 / 03</span></div>
