@@ -100,6 +100,103 @@ messages.en['ticker.text'] = 'AUTHORITATIVE SOURCES ✦ PROVENANCE BY DEFAULT �
 messages.zh['ticker.text'] = '权威来源 ✦ 保留来源依据 ✦ 幂等更新 ✦ 香港与新加坡试点';
 for (const table of [messages, typeLabels, eventLabels]) table['zh-TW'] = Object.fromEntries(Object.entries(table.zh).map(([key, value]) => [key, traditional(value)]));
 
+Object.assign(messages["en"], {
+    'review.title': "Review briefing",
+    'review.open': "Open read-only briefing",
+    'review.boundary': "Review saved regulatory signals and their official sources. Nothing is sent or scheduled here.",
+    'review.scope': "Timeline scope",
+    'review.loading': "Loading review briefing…",
+    'review.cachedLoading': "Refreshing. Showing the previous preview for this scope.",
+    'review.cachedFailure': "Refresh failed. Showing the last readable preview for this scope.",
+    'review.loadError': "The review briefing is unavailable.",
+    'review.refresh': "Refresh preview",
+    'review.partial': "Some sources were unavailable, returned no matches, or remain unverified. Coverage is incomplete.",
+    'review.observed': "All tracked sources returned matches at their last check. This does not establish complete or current coverage.",
+    'review.unknown': "No source checks are recorded for this scope. Coverage is unconfirmed.",
+    'review.noEntries': "No candidate regulatory events in the saved records for this scope. This does not mean nothing changed.",
+    'review.results': "Up to five latest saved candidate events, not a daily cutoff or legal verification.",
+    'review.excluded': "{n} source refresh records were not counted as rule changes. They remain in the timeline.",
+    'review.details': "Source observations",
+    'review.checked': "Last check",
+    'review.successful': "Last successful collection",
+    'review.observationTitle': "From source monitoring, not verified changes",
+    'review.captured': "Captured at",
+    'review.missingSummary': "No saved summary",
+    'review.missingTranslation': "Chinese summary unavailable; showing the saved English summary.",
+    'review.source': "Official source",
+    'review.sourceMissing': "No usable official link",
+    'review.noTime': "Not recorded",
+    'review.available': "Matches collected",
+    'review.failed': "Source check failed",
+    'review.empty': "No matches; needs verification",
+    'review.unknownSource': "Not checked",
+    'review.running': "Check in progress",
+});
+Object.assign(messages["zh"], {
+    'review.title': "简报复核",
+    'review.open': "打开只读简报",
+    'review.boundary': "查看已保存的法规信号和官方原文。此处不发邮件，也不设置定时发送。",
+    'review.scope': "时间线范围",
+    'review.loading': "正在加载复核简报…",
+    'review.cachedLoading': "正在刷新，先显示此范围上一次的预览。",
+    'review.cachedFailure': "刷新失败，保留此范围上一次可用的预览。",
+    'review.loadError': "复核简报暂不可用。",
+    'review.refresh': "刷新预览",
+    'review.partial': "部分来源不可用、未匹配到条目，或仍待核验，覆盖不完整。",
+    'review.observed': "各跟踪来源最近一次均采集到条目，但不能据此确认覆盖完整或内容最新。",
+    'review.unknown': "此范围没有可用的来源检查记录，覆盖情况未确认。",
+    'review.noEntries': "此范围的已存记录没有候选法规事件。这不代表法规没有变化。",
+    'review.results': "按事件日期显示最多五条已存候选，未作当日更新或法律核验承诺。",
+    'review.excluded': "{n} 条来源刷新不计为法规变化，仍可在时间线查看。",
+    'review.details': "来源检查记录",
+    'review.checked': "最近检查",
+    'review.successful': "最近成功采集",
+    'review.observationTitle': "来源观察，尚不能确认为法规变化",
+    'review.captured': "采集时间",
+    'review.missingSummary': "暂无已存摘要",
+    'review.missingTranslation': "暂无中文摘要，显示已存英文摘要。",
+    'review.source': "查看官方原文",
+    'review.sourceMissing': "无可用的官方原文链接",
+    'review.noTime': "暂无记录",
+    'review.available': "已采集到条目",
+    'review.failed': "来源检查失败",
+    'review.empty': "未匹配到条目，待核验",
+    'review.unknownSource': "尚未检查",
+    'review.running': "检查中",
+});
+Object.assign(messages["zh-TW"], {
+    'review.title': "簡報複核",
+    'review.open': "開啟唯讀簡報",
+    'review.boundary': "查看已儲存的法規訊號和官方原文。此處不會寄送郵件，也不會排程。",
+    'review.scope': "時間線範圍",
+    'review.loading': "正在載入複核簡報…",
+    'review.cachedLoading': "正在重新整理，先顯示此範圍上一次的預覽。",
+    'review.cachedFailure': "重新整理失敗，保留此範圍上一次可用的預覽。",
+    'review.loadError': "複核簡報暫時無法使用。",
+    'review.refresh': "重新整理預覽",
+    'review.partial': "部分來源無法使用、未比對到項目，或仍待查證，涵蓋不完整。",
+    'review.observed': "各追蹤來源最近一次皆擷取到項目，但不能據此確認涵蓋完整或內容最新。",
+    'review.unknown': "此範圍沒有可用的來源檢查紀錄，涵蓋情況未確認。",
+    'review.noEntries': "此範圍的已存紀錄沒有候選法規事件。這不代表法規沒有變動。",
+    'review.results': "依事件日期顯示最多五筆已存候選，未承諾為當日更新或經法律查證。",
+    'review.excluded': "{n} 筆來源重新整理不計作法規變動，仍可在時間線查看。",
+    'review.details': "來源檢查紀錄",
+    'review.checked': "最近檢查",
+    'review.successful': "最近成功擷取",
+    'review.observationTitle': "來源觀察，尚不能確認為法規變動",
+    'review.captured': "擷取時間",
+    'review.missingSummary': "暫無已存摘要",
+    'review.missingTranslation': "暫無中文摘要，顯示已存的英文摘要。",
+    'review.source': "查看官方原文",
+    'review.sourceMissing': "無可用的官方原文連結",
+    'review.noTime': "暫無紀錄",
+    'review.available': "已擷取到項目",
+    'review.failed': "來源檢查失敗",
+    'review.empty': "未比對到項目，待查證",
+    'review.unknownSource': "尚未檢查",
+    'review.running': "檢查中",
+});
+
 function t(key) { return messages[state.language][key] || key; }
 function label(value) { const pair = taxonomyLabels[value]; return pair ? ui(pair[state.language === 'en' ? 0 : 1]) : value.replaceAll('_', ' '); }
 function escapeHtml(value = '') { return String(value).replace(/[&<>'"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[char]); }
@@ -145,7 +242,7 @@ function applyTranslations() {
   toggle.value = state.language;
   toggle.setAttribute('aria-label', t('language.label'));
   if (state.updates.length) renderLatest();
-  if (initialized) renderTimeline();
+  if (initialized) { renderTimeline(); renderBriefingReview(); }
   if (state.regulations.length) renderRegulations(state.regulations.length);
   renderJurisdictionFilters();
   renderSubscriptionJurisdictionChoices();
@@ -318,7 +415,9 @@ function renderJurisdictionFilters() {
 }
 function applyTimelineFilterControls() {
   document.querySelectorAll('[data-timeline-jurisdiction]').forEach((button) => {
-    button.classList.toggle('active', button.dataset.timelineJurisdiction === (state.timelineJurisdiction || ''));
+    const active = button.dataset.timelineJurisdiction === (state.timelineJurisdiction || '');
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
   });
 }
 function renderSubscriptionJurisdictionChoices() {
@@ -564,16 +663,97 @@ function trapFocus(event) {
 }
 
 // ---- 简报预览 ----
-async function loadBriefingPreview() {
-  try {
-    const { data } = await api('/api/briefings/preview');
-    document.querySelector('#briefing-preview-body').textContent = `${data.subject}\n${data.schedule.label}\n\n${data.text}`;
-  } catch (error) {
-    document.querySelector('#briefing-preview-body').innerHTML = errorCard(error.message, 'briefing');
-  }
+// The review uses the same jurisdiction chip as the full timeline. Retain only
+// a same-scope, in-session response; a late response cannot change the view.
+const review = { requestId: 0, phase: 'idle', cache: new Map() };
+
+function observationDate(value) {
+  if (!value || !Number.isFinite(Date.parse(value))) return t('review.noTime');
+  return new Date(value).toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
 }
 
-// ---- 订阅（含双重确认提示） ----
+function officialReviewUrl(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === 'https:' && !url.username && !url.password) return url.href;
+  } catch { /* The link is unusable. Keep the candidate available for review. */ }
+  return '';
+}
+
+function renderBriefingReview() {
+  const scope = state.timelineJurisdiction;
+  const panel = document.querySelector('#briefing-review');
+  if (!panel.open) return;
+  const copy = review.cache.get(scope);
+  const status = document.querySelector('#briefing-review-status');
+  const body = document.querySelector('#briefing-review-content');
+  const phase = review.phase;
+  const scopeLabel = scope ? jurisdictionName(scope) : t('filter.all');
+  status.innerHTML = `<p><b>${escapeHtml(t('review.scope'))}: ${escapeHtml(scopeLabel)}</b></p>`;
+  if (phase === 'loading') {
+    status.innerHTML += `<p>${escapeHtml(t(copy ? 'review.cachedLoading' : 'review.loading'))}</p>`;
+  } else if (phase === 'error') {
+    status.innerHTML += `<p>${escapeHtml(t(copy ? 'review.cachedFailure' : 'review.loadError'))}</p>`;
+  }
+  if (phase !== 'loading') {
+    status.innerHTML += `<button type="button" class="retry-button" data-review-refresh>${escapeHtml(t(phase === 'error' ? 'retry' : 'review.refresh'))}</button>`;
+  }
+  body.setAttribute('aria-busy', String(phase === 'loading'));
+  if (!copy) { body.innerHTML = ''; return; }
+  const observed = copy.sources.some((source) => source.checkedAt && Number.isFinite(Date.parse(source.checkedAt)));
+  const allMatched = copy.sources.every((source) => source.status === 'available' && source.checkedAt && Number.isFinite(Date.parse(source.checkedAt)));
+  const coverageKey = !observed ? 'review.unknown' : allMatched ? 'review.observed' : 'review.partial';
+  const previousDetailsOpen = body.querySelector('.review-observations')?.open;
+  const reviewStatuses = { available: 'available', empty: 'empty', failed: 'failed', running: 'running' };
+  const sources = copy.sources.map((source) => `<li><b>${escapeHtml(source.name)}</b> ·
+    ${escapeHtml(t('review.' + (Object.hasOwn(reviewStatuses, source.status) ? reviewStatuses[source.status] : 'unknownSource')))}<br>
+    ${escapeHtml(t('review.checked'))}: ${escapeHtml(observationDate(source.checkedAt))} ·
+    ${escapeHtml(t('review.successful'))}: ${escapeHtml(observationDate(source.lastSuccessfulAt))}</li>`).join('');
+  const record = (item, observedOnly = false) => {
+    const href = officialReviewUrl(item.sourceUrl);
+    const translationMissing = state.language !== 'en' && !item.summaryZh && item.summary;
+    const summary = (state.language === 'en' ? item.summary : item.summaryZh || item.summary) || t('review.missingSummary');
+    return `<li data-review-id="${escapeHtml(item.id)}">
+      <b>${escapeHtml(item.title)}</b>
+      <small class="review-meta">${observedOnly ? escapeHtml(t('review.captured') + ': ' + observationDate(item.capturedAt)) : escapeHtml(item.eventDate)} · ${escapeHtml(item.jurisdiction)} · ${escapeHtml(eventLabels[state.language][item.eventType] || item.eventType)}</small>
+      <p>${escapeHtml(summary)}${translationMissing ? ` <small>(${escapeHtml(t('review.missingTranslation'))})</small>` : ''}</p>
+      <small class="review-meta">${escapeHtml(item.sourceName)} · ${href
+        ? `<a class="source-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('review.source'))} ↗</a>`
+        : escapeHtml(t('review.sourceMissing'))}</small>
+    </li>`;
+  };
+  const cards = copy.updates.map((item) => record(item)).join('');
+  const observedCards = copy.observations.map((item) => record(item, true)).join('');
+  body.innerHTML = `<p class="review-coverage">${escapeHtml(t(coverageKey))}</p>
+    ${sources ? `<details class="review-observations"${previousDetailsOpen ? ' open' : ''}><summary>${escapeHtml(t('review.details'))}</summary><ul>${sources}</ul></details>` : ''}
+    <p>${escapeHtml(t(cards ? 'review.results' : 'review.noEntries'))}</p>
+    ${cards ? `<ol class="review-records">${cards}</ol>` : ''}
+    ${observedCards ? `<h3>${escapeHtml(t('review.observationTitle'))}</h3><ol class="review-records review-source-records">${observedCards}</ol>` : ''}
+    ${copy.refreshRecords ? `<p class="review-excluded">${escapeHtml(t('review.excluded').replace('{n}', copy.refreshRecords))}</p>` : ''}`;
+}
+
+async function loadBriefingReview() {
+  if (!document.querySelector('#briefing-review').open) return;
+  const requestId = ++review.requestId;
+  const scope = state.timelineJurisdiction;
+  review.phase = 'loading';
+  renderBriefingReview();
+  try {
+    const query = new URLSearchParams({ jurisdiction: scope });
+    const { data } = await api(`/api/briefings/review?${query}`);
+    if (requestId !== review.requestId || scope !== state.timelineJurisdiction) return;
+    if (data?.jurisdiction !== scope || !Array.isArray(data.updates) || !Array.isArray(data.observations) || !Array.isArray(data.sources)) {
+      throw new Error('Malformed or mismatched review payload');
+    }
+    review.cache.set(scope, data);
+    review.phase = 'ready';
+  } catch {
+    if (requestId !== review.requestId || scope !== state.timelineJurisdiction) return;
+    review.phase = 'error';
+  }
+  renderBriefingReview();
+}
+
 function restoreSubscription() {
   if (!state.subscriber) { updatePendingBanner(); return; }
   const form = document.querySelector('#subscription-form');
@@ -672,7 +852,7 @@ function bindEvents() {
   document.querySelectorAll('[data-jurisdiction-jump]').forEach((button) => button.addEventListener('click', () => { navigateTo('/library?jurisdiction=' + encodeURIComponent(button.dataset.jurisdictionJump)); }));
   document.addEventListener('click', (event) => {
     const retry = event.target.closest('[data-retry]');
-    if (retry) { event.preventDefault(); const loaders = { health: loadHealth, updates: loadUpdates, timeline: () => loadTimeline(timeline.retry), regulations: loadRegulations, briefing: loadBriefingPreview }; if (loaders[retry.dataset.retry]) loaders[retry.dataset.retry](); return; }
+    if (retry) { event.preventDefault(); const loaders = { health: loadHealth, updates: loadUpdates, timeline: () => loadTimeline(timeline.retry), regulations: loadRegulations }; if (loaders[retry.dataset.retry]) loaders[retry.dataset.retry](); return; }
     const link = event.target.closest('a[href]');
     if (link) { const href = link.getAttribute('href'); if (href && href.startsWith('/')) { event.preventDefault(); navigateTo(href); return; } }
     const choice = event.target.closest('[data-jurisdiction-choice]');
@@ -682,7 +862,26 @@ function bindEvents() {
     const jurisdictionChip = event.target.closest('[data-jurisdiction]');
     if (jurisdictionChip) { state.jurisdiction = jurisdictionChip.dataset.jurisdiction; applyLibraryFilterControls(); syncLibraryUrl(); loadRegulations(); return; }
     const timelineChip = event.target.closest('[data-timeline-jurisdiction]');
-    if (timelineChip) { state.timelineJurisdiction = timelineChip.dataset.timelineJurisdiction; applyTimelineFilterControls(); loadTimeline('reset'); return; }
+    if (timelineChip) {
+      state.timelineJurisdiction = timelineChip.dataset.timelineJurisdiction;
+      applyTimelineFilterControls();
+      loadTimeline('reset');
+      loadBriefingReview();
+      return;
+    }
+    if (event.target.closest('[data-review-entry]')) {
+      navigateTo(LEGACY_PATHS.timeline);
+      const panel = document.querySelector('#briefing-review');
+      if (panel.open) loadBriefingReview();
+      else panel.open = true;
+      panel.querySelector('summary').focus();
+      return;
+    }
+    if (event.target.closest('[data-review-refresh]')) {
+      loadBriefingReview();
+      document.querySelector('#briefing-review > summary').focus();
+      return;
+    }
     if (event.target.closest('[data-timeline-more]')) { loadTimeline('more'); return; }
     if (event.target.closest('[data-timeline-reset]')) {
       loadTimeline('reset');
@@ -701,6 +900,7 @@ function bindEvents() {
       const card = event.target.closest('[data-regulation-id]'); if (card) openRegulation(card.dataset.regulationId, card);
     }
   });
+  document.querySelector('#briefing-review').addEventListener('toggle', loadBriefingReview);
   document.querySelector('#detail-close').addEventListener('click', closeDetail);
   document.querySelector('.overlay-backdrop').addEventListener('click', closeDetail);
   document.querySelector('#subscription-form').addEventListener('submit', submitSubscription);
@@ -716,6 +916,6 @@ async function init() {
   route();
   initialized = true;
   startPolling();
-  await Promise.allSettled([loadHealth(), loadTaxonomy(), loadUpdates(), loadTimeline(), loadRegulations(), loadBriefingPreview(), loadSourceStatus()]);
+  await Promise.allSettled([loadHealth(), loadTaxonomy(), loadUpdates(), loadTimeline(), loadRegulations(), loadSourceStatus()]);
 }
 init();

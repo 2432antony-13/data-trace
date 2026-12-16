@@ -180,6 +180,20 @@ export function mapUpdate(row) {
   };
 }
 
+// A review of saved regulatory events, not a preview of a sent or scheduled email.
+export function buildBriefingReview(db, sourceStatus, jurisdiction = '') {
+  const scope = jurisdiction ? ' AND jurisdiction=?' : '';
+  const params = jurisdiction ? [jurisdiction] : [];
+  const updates = db.prepare(`SELECT * FROM updates WHERE status='published' AND event_type <> 'source_refresh'${scope}
+    ORDER BY event_date DESC, id LIMIT 5`).all(...params).map(mapUpdate);
+  const refreshRecords = db.prepare(`SELECT COUNT(*) AS n FROM updates WHERE status='published'
+    AND event_type='source_refresh'${scope}`).get(...params).n;
+  const sources = sourceStatus.sources.filter((item) => !jurisdiction || item.jurisdiction === jurisdiction);
+  const observations = db.prepare(`SELECT * FROM updates WHERE status='published' AND event_type='source_refresh'${scope}
+    ORDER BY source_checked_at DESC, id LIMIT 3`).all(...params).map((row) => ({ ...mapUpdate(row), capturedAt: row.source_checked_at }));
+  return { data: { jurisdiction, updates, observations, refreshRecords, sources } };
+}
+
 export function beijingParts(value) {
   const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23'
@@ -496,6 +510,14 @@ function handleApi(request, response, url, db, env, limiter) {
     // Preserve total as the page length for existing consumers.
     const data = rows.slice(0, limit).map(mapUpdate);
     return json(response, 200, { data, total: data.length, hasMore: rows.length > limit });
+  }
+
+  if (request.method === 'GET' && url.pathname === '/api/briefings/review') {
+    const jurisdiction = url.searchParams.get('jurisdiction') || '';
+    if (jurisdiction && !db.prepare('SELECT code FROM jurisdictions WHERE code=? AND active=1').get(jurisdiction)) {
+      return json(response, 422, { error: 'Unknown or inactive review jurisdiction.' });
+    }
+    return json(response, 200, buildBriefingReview(db, getSourceStatus(db), jurisdiction));
   }
 
   if (request.method === 'GET' && url.pathname === '/api/briefings/preview') {

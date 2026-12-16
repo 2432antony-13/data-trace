@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { createDataTraceServer, mapUpdate } from '../src/server.mjs';
+import { buildBriefingReview, createDataTraceServer, mapUpdate } from '../src/server.mjs';
 import { getSourceStatus } from '../src/ingest/status.mjs';
 
 const moduleDir = dirname(fileURLToPath(import.meta.url));
@@ -85,6 +85,8 @@ const previews = {
   HK: await getJson('/api/briefings/preview?jurisdiction=HK'),
   SG: await getJson('/api/briefings/preview?jurisdiction=SG')
 };
+const reviewScopes = ['', ...jurisdictions.data.filter((item) => item.active).map((item) => item.code)];
+const reviews = Object.fromEntries(reviewScopes.map((code) => [code, buildBriefingReview(db, sourceStatus, code)]));
 const details = {};
 for (const item of regulations.data) {
   details['/api/regulations/' + item.id] = await getJson('/api/regulations/' + encodeURIComponent(item.id));
@@ -106,6 +108,7 @@ window.__DT_STATIC__ = {
   regulations: ${JSON.stringify(regulations.data)},
   updates: ${JSON.stringify(updates.data)},
   previews: ${JSON.stringify(previews)},
+  reviews: ${JSON.stringify(reviews)},
   details: ${JSON.stringify(details)},
   filterRegulations: function (query) {
     var rows = this.regulations.slice();
@@ -143,8 +146,8 @@ window.__DT_STATIC__ = {
     '/api/jurisdictions': S.jurisdictions
   });
   var realFetch = window.fetch.bind(window);
-  function okJson(value) {
-    return Promise.resolve({ ok: true, status: 200, json: function () { return Promise.resolve(value); } });
+  function okJson(value, status = 200) {
+    return Promise.resolve({ ok: status < 400, status: status, json: function () { return Promise.resolve(value); } });
   }
   function blocked() {
     return Promise.resolve({ ok: false, status: 403, json: function () { return Promise.resolve({ error: (typeof document !== 'undefined' && document.documentElement.lang === 'en') ? 'Static demo: browsing, filtering and search are available. Subscriptions and email require the full service.' : (typeof document !== 'undefined' && document.documentElement.lang === 'zh-TW') ? '靜態示範版：瀏覽、篩選與搜尋可用；訂閱與郵件需部署完整服務。' : S.demoNotice }); } });
@@ -163,6 +166,10 @@ window.__DT_STATIC__ = {
     if (method !== 'GET') return blocked();
     if (pathname === '/api/regulations') return okJson(S.filterRegulations(queryParams(url)));
     if (pathname === '/api/updates') return okJson(S.filterUpdates(queryParams(url)));
+    if (pathname === '/api/briefings/review') {
+      var scope = url.searchParams.get('jurisdiction') || '';
+      return Object.hasOwn(S.reviews, scope) ? okJson(S.reviews[scope]) : okJson({ error: 'Unknown or inactive review jurisdiction.' }, 422);
+    }
     if (pathname.indexOf('/api/briefings/preview') === 0) {
       var j = queryParams(url).jurisdiction;
       return okJson(S.previews[j] || S.previews['']);
@@ -216,6 +223,15 @@ const next = await getJson('/api/updates?' + nextQuery);
 compareWithDetail(S.filterUpdates(toQuery(nextQuery)), next, 'updates continuation');
 assert.deepEqual(next.data, updates.data.slice(5, 10), '第二页应紧接第一页，且不得重复');
 console.log('[demo-build] 更新线续页校验通过');
+for (const code of reviewScopes) {
+  const path = '/api/briefings/review?' + new URLSearchParams({ jurisdiction: code });
+  const live = (await getJson(path)).data;
+  const baked = S.reviews[code].data;
+  // The static build intentionally retains prior source observations from source-status.json.
+  compareWithDetail({ ...baked, sources: live.sources }, live, 'briefing review ' + code);
+  compareWithDetail(baked.sources, sourceStatus.sources.filter((item) => !code || item.jurisdiction === code), 'review observations ' + code);
+}
+console.log('[demo-build] 简报事件与来源观察校验通过');
 
 // ---------- 改造 app.js（子路径 BASE_PATH 适配，逐处断言恰好一次） ----------
 console.log('[demo-build] 改造 app.js 路由…');
