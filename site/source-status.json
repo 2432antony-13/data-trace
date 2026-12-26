@@ -5,7 +5,7 @@
       "name": "PCPD Hong Kong",
       "jurisdiction": "HK",
       "status": "failed",
-      "checkedAt": "2026-12-25T08:21:48.284Z",
+      "checkedAt": "2026-12-26T07:58:30.480Z",
       "lastSuccessfulAt": null,
       "inserted": 0,
       "unchanged": 0
@@ -14,10 +14,10 @@
       "code": "hkel-dataset",
       "name": "Hong Kong e-Legislation (DATA.GOV.HK)",
       "jurisdiction": "HK",
-      "status": "failed",
-      "checkedAt": "2026-12-25T08:21:48.844Z",
-      "lastSuccessfulAt": "2026-12-24T08:03:17.155Z",
-      "inserted": 0,
+      "status": "available",
+      "checkedAt": "2026-12-26T07:58:31.233Z",
+      "lastSuccessfulAt": "2026-12-26T07:58:31.233Z",
+      "inserted": 12,
       "unchanged": 0
     },
     {
@@ -25,7 +25,7 @@
       "name": "PDPC Singapore",
       "jurisdiction": "SG",
       "status": "failed",
-      "checkedAt": "2026-12-25T08:21:49.109Z",
+      "checkedAt": "2026-12-26T07:58:31.566Z",
       "lastSuccessfulAt": null,
       "inserted": 0,
       "unchanged": 0
@@ -35,7 +35,7 @@
       "name": "Monetary Authority of Singapore",
       "jurisdiction": "SG",
       "status": "empty",
-      "checkedAt": "2026-12-25T08:21:49.797Z",
+      "checkedAt": "2026-12-26T07:58:32.825Z",
       "lastSuccessfulAt": null,
       "inserted": 0,
       "unchanged": 0
@@ -45,7 +45,7 @@
       "name": "IMDA Singapore",
       "jurisdiction": "SG",
       "status": "failed",
-      "checkedAt": "2026-12-25T08:21:50.007Z",
+      "checkedAt": "2026-12-26T07:58:33.199Z",
       "lastSuccessfulAt": "2026-12-22T08:14:34.091Z",
       "inserted": 0,
       "unchanged": 0
