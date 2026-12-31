@@ -34,6 +34,9 @@ const messages = {
     'library.search': 'Search rules, duties or authorities', 'filter.all': 'All', 'filter.allIndustries': 'All industries', 'filter.allTopics': 'All topics', 'filter.allTypes': 'All instrument types',
     'type.legislation': 'Primary legislation', 'type.subsidiary_legislation': 'Subsidiary legislation', 'type.regulator_guidance': 'Regulatory guidance', 'type.code_of_practice': 'Code of practice',
     'timeline.title': 'Regulatory change timeline', 'timeline.body': 'Every commencement, amendment and guidance event links back to its instrument and official source.',
+    'timeline.more': 'Load earlier events', 'timeline.reset': 'Back to latest',
+    'timeline.loading': 'Loading events…', 'timeline.error': 'Could not load events. Please retry.',
+    'timeline.progress': '{n} events loaded', 'timeline.end': 'End of timeline · {n} events',
     'impact.high': 'High impact', 'impact.medium': 'Medium impact', 'impact.low': 'Routine',
     'subscribe.title': 'Do not leave change<br>inside the browser.', 'subscribe.body': 'Choose one or more jurisdictions and delivery modes. Daily briefings run at 08:00 Beijing time; high-impact alerts are prepared immediately.',
     'subscribe.settings': 'Subscription settings', 'subscribe.email': 'Work email', 'subscribe.delivery': 'Delivery',
@@ -57,6 +60,9 @@ const messages = {
     'library.search': '搜索法规、义务或发布机关', 'filter.all': '全部', 'filter.allIndustries': '全部行业', 'filter.allTopics': '全部主题', 'filter.allTypes': '全部文书类型',
     'type.legislation': '主要立法', 'type.subsidiary_legislation': '附属法规', 'type.regulator_guidance': '监管指引', 'type.code_of_practice': '实务守则',
     'timeline.title': '规则更新线', 'timeline.body': '从生效、修订到指引发布，每个事件均回链至对应法规和官方来源。',
+    'timeline.more': '加载更早的记录', 'timeline.reset': '返回最新记录',
+    'timeline.loading': '正在加载记录…', 'timeline.error': '加载失败，请重试。',
+    'timeline.progress': '已加载 {n} 条记录', 'timeline.end': '已到末尾，共 {n} 条记录',
     'impact.high': '高影响', 'impact.medium': '中影响', 'impact.low': '常规更新',
     'subscribe.title': '别让变化<br>停在浏览器里。', 'subscribe.body': '选择一个或多个法域与触达方式。每日简报在北京时间 8:00 生成，高影响修订与新规即时生成 alert。',
     'subscribe.settings': '订阅设置', 'subscribe.email': '工作邮箱', 'subscribe.delivery': '接收内容',
@@ -138,7 +144,8 @@ function applyTranslations() {
   const toggle = document.querySelector('#language-toggle');
   toggle.value = state.language;
   toggle.setAttribute('aria-label', t('language.label'));
-  if (state.updates.length) { renderLatest(); renderTimeline(); }
+  if (state.updates.length) renderLatest();
+  if (initialized) renderTimeline();
   if (state.regulations.length) renderRegulations(state.regulations.length);
   renderJurisdictionFilters();
   renderSubscriptionJurisdictionChoices();
@@ -344,9 +351,8 @@ async function loadUpdates() {
       state.updates = next;
       renderLatest();
     }
-    await loadTimeline();
   } catch (error) {
-    renderUpdatesError(error.message);
+    document.querySelector('#latest-updates').innerHTML = errorCard(error.message, 'updates');
   }
 }
 function renderLatest() {
@@ -357,33 +363,84 @@ function renderLatest() {
     </article>`).join('');
 }
 let timelineRequestId = 0;
-async function loadTimeline() {
+const timeline = { loading: false, hasMore: false, expanded: false, retry: null };
+
+async function loadTimeline(mode = 'refresh') {
+  const more = mode === 'more';
+  if (mode !== 'reset' && timeline.loading) return;
+  if (more && !timeline.hasMore) return;
   const requestId = ++timelineRequestId;
+  if (mode === 'reset') {
+    state.timelineUpdates = [];
+    timeline.hasMore = timeline.expanded = false;
+  }
+  timeline.loading = true;
+  timeline.retry = null;
+  const previousCount = state.timelineUpdates.length;
+  if (!previousCount) document.querySelector('#timeline-list').innerHTML = skeletons(5);
+  renderTimelineControls();
   try {
-    const params = new URLSearchParams({ limit: '100' });
+    const params = new URLSearchParams({ limit: '50' });
     if (state.timelineJurisdiction) params.set('jurisdiction', state.timelineJurisdiction);
-    const { data } = await api(`/api/updates?${params}`);
+    if (more) {
+      const last = state.timelineUpdates.at(-1);
+      params.set('afterDate', last.eventDate);
+      params.set('afterId', last.id);
+    }
+    const { data, hasMore } = await api(`/api/updates?${params}`);
     if (requestId !== timelineRequestId) return;
-    state.timelineUpdates = data;
-    renderTimeline();
-  } catch (error) {
-    if (requestId === timelineRequestId) document.querySelector('#timeline-list').innerHTML = errorCard(error.message, 'updates');
+    state.timelineUpdates = more ? state.timelineUpdates.concat(data) : data;
+    timeline.hasMore = hasMore;
+    timeline.expanded = more;
+  } catch {
+    if (requestId !== timelineRequestId) return;
+    // Keep readable rows on failure. Retry from the same boundary, not page one.
+    timeline.retry = more ? 'more' : 'refresh';
+  }
+  timeline.loading = false;
+  renderTimeline(more ? previousCount : 0);
+  if (more && !timeline.retry && document.activeElement === document.body) {
+    document.querySelectorAll('#timeline-list .timeline-item')[previousCount]?.focus({ preventScroll: true });
   }
 }
-function renderTimeline() {
+
+function renderTimelineControls() {
+  const count = state.timelineUpdates.length;
+  const progress = document.querySelector('#timeline-progress');
+  const controls = document.querySelector('#timeline-controls');
+  document.querySelector('#timeline-list').setAttribute('aria-busy', String(timeline.loading));
+  if (timeline.loading) {
+    progress.textContent = t('timeline.loading');
+    controls.innerHTML = '';
+    return;
+  }
+  progress.textContent = count ? t(timeline.hasMore ? 'timeline.progress' : 'timeline.end').replace('{n}', count) : '';
+  controls.innerHTML = timeline.retry ? errorCard(t('timeline.error'), 'timeline') : '';
+  if (timeline.hasMore && !timeline.retry) {
+    controls.innerHTML += `<button type="button" class="retry-button" data-timeline-more aria-controls="timeline-list">${t('timeline.more')}</button>`;
+  }
+  if (timeline.expanded) {
+    controls.innerHTML += `<button type="button" class="chip" data-timeline-reset>${t('timeline.reset')}</button>`;
+  }
+}
+
+function renderTimeline(start = 0) {
+  renderTimelineControls();
+  const list = document.querySelector('#timeline-list');
   const items = state.timelineUpdates;
-  document.querySelector('#timeline-list').innerHTML = items.map((item) => uiTemplate`
-    <article class="timeline-item ${escapeHtml(item.importance)}"><time class="timeline-date">${escapeHtml(item.eventDate.replaceAll('-', '.'))}</time>
+  if (!items.length && (timeline.loading || timeline.retry)) {
+    list.innerHTML = timeline.loading ? skeletons(5) : '';
+    return;
+  }
+  const html = items.slice(start).map((item) => uiTemplate`
+    <article class="timeline-item ${escapeHtml(item.importance)}" tabindex="-1"><time class="timeline-date">${escapeHtml(item.eventDate.replaceAll('-', '.'))}</time>
       <div class="timeline-content"><div class="timeline-meta"><span>${escapeHtml(item.jurisdiction)}</span><span>${escapeHtml(eventLabels[state.language][item.eventType] || item.eventType)}</span></div>
       <h2>${escapeHtml(item.title)}</h2><p>${escapeHtml(state.language !== 'en' ? item.summaryZh : item.summary)}</p>
       <div class="keywords">${item.industries.map((value) => `<span>${escapeHtml(label(value))}</span>`).join('')}</div>
       <a class="source-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(item.sourceName)} · ${state.language === 'en' ? 'official source' : ui('查看原文')} ↗</a></div>
-    </article>`).join('') || uiTemplate`<div class="empty-state">${state.language === 'en' ? 'No updates for this jurisdiction.' : ui('该法域暂无更新记录。')}</div>`;
-}
-function renderUpdatesError(message) {
-  const card = errorCard(message, 'updates');
-  document.querySelector('#latest-updates').innerHTML = card;
-  document.querySelector('#timeline-list').innerHTML = card;
+    </article>`).join('');
+  if (start) list.insertAdjacentHTML('beforeend', html);
+  else list.innerHTML = html || uiTemplate`<div class="empty-state">${state.language === 'en' ? 'No updates for this jurisdiction.' : ui('该法域暂无更新记录。')}</div>`;
 }
 
 // ---- 法规库：筛选状态与 URL query 同步 ----
@@ -587,7 +644,9 @@ async function unsubscribe() {
 
 // ---- 实时刷新（轮询 + 可见性） ----
 async function refreshLive() {
-  await Promise.allSettled([loadHealth(), loadUpdates(), loadSourceStatus()]);
+  // Returning from an official source must not collapse a reader's expanded history.
+  await Promise.allSettled([loadHealth(), loadUpdates(), loadSourceStatus(),
+    !timeline.expanded && !timeline.retry ? loadTimeline() : undefined]);
 }
 function startPolling() {
   window.setInterval(refreshLive, 5 * 60 * 1000);
@@ -613,7 +672,7 @@ function bindEvents() {
   document.querySelectorAll('[data-jurisdiction-jump]').forEach((button) => button.addEventListener('click', () => { navigateTo('/library?jurisdiction=' + encodeURIComponent(button.dataset.jurisdictionJump)); }));
   document.addEventListener('click', (event) => {
     const retry = event.target.closest('[data-retry]');
-    if (retry) { event.preventDefault(); const loaders = { health: loadHealth, updates: loadUpdates, regulations: loadRegulations, briefing: loadBriefingPreview }; if (loaders[retry.dataset.retry]) loaders[retry.dataset.retry](); return; }
+    if (retry) { event.preventDefault(); const loaders = { health: loadHealth, updates: loadUpdates, timeline: () => loadTimeline(timeline.retry), regulations: loadRegulations, briefing: loadBriefingPreview }; if (loaders[retry.dataset.retry]) loaders[retry.dataset.retry](); return; }
     const link = event.target.closest('a[href]');
     if (link) { const href = link.getAttribute('href'); if (href && href.startsWith('/')) { event.preventDefault(); navigateTo(href); return; } }
     const choice = event.target.closest('[data-jurisdiction-choice]');
@@ -623,7 +682,13 @@ function bindEvents() {
     const jurisdictionChip = event.target.closest('[data-jurisdiction]');
     if (jurisdictionChip) { state.jurisdiction = jurisdictionChip.dataset.jurisdiction; applyLibraryFilterControls(); syncLibraryUrl(); loadRegulations(); return; }
     const timelineChip = event.target.closest('[data-timeline-jurisdiction]');
-    if (timelineChip) { state.timelineJurisdiction = timelineChip.dataset.timelineJurisdiction; applyTimelineFilterControls(); loadTimeline(); return; }
+    if (timelineChip) { state.timelineJurisdiction = timelineChip.dataset.timelineJurisdiction; applyTimelineFilterControls(); loadTimeline('reset'); return; }
+    if (event.target.closest('[data-timeline-more]')) { loadTimeline('more'); return; }
+    if (event.target.closest('[data-timeline-reset]')) {
+      loadTimeline('reset');
+      document.querySelector('[data-timeline-jurisdiction].active')?.focus();
+      return;
+    }
     const card = event.target.closest('[data-regulation-id]'); if (card) { openRegulation(card.dataset.regulationId, card); return; }
     const update = event.target.closest('[data-update-regulation]'); if (update?.dataset.updateRegulation) { openRegulation(update.dataset.updateRegulation, update); return; }
   });
@@ -651,6 +716,6 @@ async function init() {
   route();
   initialized = true;
   startPolling();
-  await Promise.allSettled([loadHealth(), loadTaxonomy(), loadUpdates(), loadRegulations(), loadBriefingPreview(), loadSourceStatus()]);
+  await Promise.allSettled([loadHealth(), loadTaxonomy(), loadUpdates(), loadTimeline(), loadRegulations(), loadBriefingPreview(), loadSourceStatus()]);
 }
 init();

@@ -126,9 +126,12 @@ window.__DT_STATIC__ = {
     if (query.jurisdiction) rows = rows.filter(function (r) { return r.jurisdiction === query.jurisdiction; });
     if (query.industry) rows = rows.filter(function (r) { return Array.isArray(r.industries) && r.industries.includes(query.industry); });
     if (query.topic) rows = rows.filter(function (r) { return Array.isArray(r.topics) && r.topics.includes(query.topic); });
-    var limit = Math.min(Math.max(Number(query.limit) || 50, 1), 100);
-    rows = rows.slice(0, limit);
-    return { data: rows, total: rows.length };
+    if (query.afterDate && query.afterId) rows = rows.filter(function (r) {
+      return r.eventDate < query.afterDate || (r.eventDate === query.afterDate && r.id > query.afterId);
+    });
+    var limit = Math.min(Math.max(Math.floor(Number(query.limit) || 50), 1), 100);
+    var data = rows.slice(0, limit);
+    return { data: data, total: data.length, hasMore: rows.length > limit };
   }
 };
 (function () {
@@ -204,6 +207,15 @@ for (const combo of updCombos) {
   compareWithDetail(got, expected, 'updates ' + combo);
 }
 console.log('[demo-build] 筛选校验 13 组全部一致');
+
+// Compare a real continuation, not just two implementations of the first page.
+const first = await getJson('/api/updates?limit=5');
+const anchor = first.data.at(-1);
+const nextQuery = new URLSearchParams({ limit: '5', afterDate: anchor.eventDate, afterId: anchor.id });
+const next = await getJson('/api/updates?' + nextQuery);
+compareWithDetail(S.filterUpdates(toQuery(nextQuery)), next, 'updates continuation');
+assert.deepEqual(next.data, updates.data.slice(5, 10), '第二页应紧接第一页，且不得重复');
+console.log('[demo-build] 更新线续页校验通过');
 
 // ---------- 改造 app.js（子路径 BASE_PATH 适配，逐处断言恰好一次） ----------
 console.log('[demo-build] 改造 app.js 路由…');
